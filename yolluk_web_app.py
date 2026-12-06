@@ -1,4 +1,3 @@
-yolluk_web_app.py
 import io
 import json
 import os
